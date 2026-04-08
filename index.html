@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cines Plato - Tu Experiencia Cinematográfica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Cines Plato</h1>
+            <nav>
+                <ul>
+                    <li><a href="#cartelera">Cartelera</a></li>
+                    <li><a href="#proximamente">Próximamente</a></li>
+                    <li><a href="#promociones">Promociones</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <h2>Las mejores películas, los mejores momentos.</h2>
+                <button class="btn-primary">Ver Cartelera</button>
+            </div>
+        </section>
+
+        <section id="cartelera" class="movies-section">
+            <div class="container">
+                <h2>En Cartelera</h2>
+                <div class="movie-grid">
+                    <!-- Las películas se cargarán aquí con JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="proximamente" class="movies-section">
+            <div class="container">
+                <h2>Próximamente</h2>
+                <div class="movie-grid">
+                    <div class="movie-card">
+                        <img src="https://via.placeholder.com/200x300?text=Proximamente+1" alt="Película Próximamente 1">
+                        <h3>Película Próximamente 1</h3>
+                        <p>Género: Acción</p>
+                        <p>Estreno: 25 de Diciembre</p>
+                    </div>
+                    <div class="movie-card">
+                        <img src="https://via.placeholder.com/200x300?text=Proximamente+2" alt="Película Próximamente 2">
+                        <h3>Película Próximamente 2</h3>
+                        <p>Género: Comedia</p>
+                        <p>Estreno: 10 de Enero</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="promociones">
+            <div class="container">
+                <h2>Promociones Especiales</h2>
+                <div class="promo-card">
+                    <h3>2x1 en Entradas los Martes</h3>
+                    <p>Disfruta de tus películas favoritas con un acompañante.</p>
+                </div>
+                <div class="promo-card">
+                    <h3>Combo Familiar</h3>
+                    <p>Palomitas grandes, 2 refrescos y 2 dulces por solo $10.99</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Cines Plato. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#"><img src="https://via.placeholder.com/30?text=FB" alt="Facebook"></a>
+                <a href="#"><img src="https://via.placeholder.com/30?text=TW" alt="Twitter"></a>
+                <a href="#"><img src="https://via.placeholder.com/30?text=IG" alt="Instagram"></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modal-movie-title"></h3>
+            <p><strong>Género:</strong> <span id="modal-movie-genre"></span></p>
+            <p><strong>Duración:</strong> <span id="modal-movie-duration"></span></p>
+            <p><strong>Sinopsis:</strong> <span id="modal-movie-synopsis"></span></p>
+            <h4>Horarios:</h4>
+            <div id="modal-showtimes"></div>
+            <button class="btn-primary buy-tickets-btn">Comprar Boletos</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
